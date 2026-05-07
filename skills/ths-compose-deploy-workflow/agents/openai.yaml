@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Compose Deploy Workflow"
+  short_description: "Guard Docker Compose deploys"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ths-compose-deploy-workflow to preflight and safely run a <ORG_CODE> Docker Compose deploy only after approval."
+policy:
+  allow_implicit_invocation: true

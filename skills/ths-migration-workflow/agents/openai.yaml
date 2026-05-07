@@ -1,0 +1,4 @@
+display_name: "<ORG_CODE> Migration Workflow"
+short_description: "Run staging/production DB migrations through Teleport and port-forward with approval gates."
+default_prompt: "Prepare <ORG_CODE> migration through Teleport: pull develop, start proxy/port-forward, inspect package scripts, and ask before running DB mutations."
+

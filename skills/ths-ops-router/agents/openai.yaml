@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Ops Router"
+  short_description: "Route <ORG_CODE> ops tasks safely"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ths-ops-router to classify this <ORG_CODE> ops request before choosing a workflow."
+policy:
+  allow_implicit_invocation: true

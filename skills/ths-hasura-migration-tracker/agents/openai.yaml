@@ -1,0 +1,4 @@
+display_name: "<ORG_CODE> Hasura Migration Tracker"
+short_description: "Verify DB objects and Hasura metadata after staging/production migrations."
+default_prompt: "Track the DB objects and Hasura metadata affected by the latest <ORG_CODE> migration, compare staging and production, and report drift without mutating."
+

@@ -1,0 +1,4 @@
+display_name: "<ORG_CODE> Backup Hygiene"
+short_description: "Audit and classify <ORG_CODE> backup files before safe archive or cleanup."
+default_prompt: "Audit <ORG_CODE> backup files, classify critical/medium/low, and produce a dry-run cleanup plan without deleting anything."
+

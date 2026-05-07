@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Release Promotion"
+  short_description: "Promote services dev to prod"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ths-release-promotion-workflow to map a <ORG_CODE> service, preflight dev/staging/production, and safely promote it with approval gates."
+policy:
+  allow_implicit_invocation: true

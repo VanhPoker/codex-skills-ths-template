@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Incident Triage"
+  short_description: "Trace <ORG_CODE> incidents to root cause"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ths-incident-triage to trace this <ORG_CODE> failure and separate service death, dependency issues, config drift, and code bugs."
+policy:
+  allow_implicit_invocation: true

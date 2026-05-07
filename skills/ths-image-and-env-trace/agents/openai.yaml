@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Image and Env Trace"
+  short_description: "Compare <ORG_CODE> images and env sources"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ths-image-and-env-trace to compare running images, compose declarations, k8s manifests, and env sources without exposing secrets."
+policy:
+  allow_implicit_invocation: true

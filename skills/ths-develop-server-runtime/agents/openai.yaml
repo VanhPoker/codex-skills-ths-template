@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Develop Server Runtime"
+  short_description: "Inspect <ORG_CODE> develop server runtime"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ths-develop-server-runtime to inspect containers and deployment state on <SSH_TARGET> without mutating it."
+policy:
+  allow_implicit_invocation: true

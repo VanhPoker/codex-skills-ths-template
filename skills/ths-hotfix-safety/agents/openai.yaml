@@ -1,0 +1,7 @@
+interface:
+  display_name: "<ORG_CODE> Hotfix Safety"
+  short_description: "Make <ORG_CODE> hotfixes with guardrails"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ths-hotfix-safety to prepare an urgent <ORG_CODE> hotfix with backup, approval, verification, and backport notes."
+policy:
+  allow_implicit_invocation: true

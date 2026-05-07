@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open <ORG_CODE> Hasura Prod"
+  short_description: "Open <ORG_CODE> prod Hasura locally"
+  default_prompt: "Use $ths-open-prod-hasura-console to open the <ORG_CODE> production Hasura console locally with the configured Hasura endpoint, project directory, and secret source."
